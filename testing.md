@@ -1,5 +1,3 @@
-# Tests
-
 # Codewars Leaderboard — Testing Documentation
 
 ## 1. Introduction
